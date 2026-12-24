@@ -10,9 +10,7 @@ Esta carpeta prepara Grok para que recomiende con las mismas reglas y los mismos
 
 ## Configuración en grok.com
 
-1. **Conector.** Basta con el oficial de GLP: `https://<host>.ts.net/<clave>/mcp`. Si Grok no ve `bean_id`, `dose_g` y `analysis` en `annotate_shot`, desconecta y vuelve a conectar el conector para que relea la lista de herramientas.
-
-   El conector `/extra/mcp` ([puente propio](../tools/glp-grok-bridge/)) ya no hace falta desde GLP 3.12.0. Lo único que añade es leer en vivo de la Gaggiuino las fases de un perfil y la lista de perfiles instalados.
+1. **Conector.** El oficial de GLP, publicado por el [proxy](../tools/glp-grok-proxy/): `https://<host>.ts.net/<clave>/mcp`. Grok guarda la lista de herramientas unas 24 horas. Si tras actualizar GLP no ve las nuevas, espera a que la renueve o quita y vuelve a añadir el conector.
 2. **Proyecto.** Crea un proyecto (p. ej. "Gaggia dial-in"):
    - Pega `instructions.md` como instrucciones del proyecto.
    - Sube `ios/dial-in-project-context.md` como archivo de conocimiento.
