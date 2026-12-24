@@ -64,7 +64,7 @@ The skill uses GLP when its tools are available and falls back to descriptions a
 
 ### Grok (grok.com)
 
-The `grok/` directory sets Grok up with the same rules as the skill, connected to GLP and to the Gaggiuino (read-only) through the bridge in `tools/glp-grok-bridge/`. See `grok/README.md`.
+The `grok/` directory sets Grok up with the same rules as the skill, connected to GLP's own MCP server through the proxy in `tools/glp-grok-proxy/`. See `grok/README.md`.
 
 ### Claude iOS App (via Projects)
 
@@ -120,7 +120,7 @@ The `ios/` directory contains a consolidated knowledge base file ready to paste 
 ├── ios/                    # Claude iOS app context
 │   └── dial-in-project-context.md
 ├── grok/                   # Grok instructions and setup
-├── tools/glp-grok-bridge/  # MCP bridge for Grok (assign coffee, read machine profiles)
+├── tools/glp-grok-proxy/   # nginx proxy that exposes GLP's MCP server to Grok
 ├── data/
 │   ├── raw/                # Anonymized Discord community data
 │   └── research/           # Processed research notes
